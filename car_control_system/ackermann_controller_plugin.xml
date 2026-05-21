@@ -1,0 +1,10 @@
+<library path="ackermann_pure_pursuit_controller">
+  <class
+    name="car_control_system::AckermannPurePursuitController"
+    type="car_control_system::AckermannPurePursuitController"
+    base_class_type="nav2_core::Controller">
+    <description>
+      Ackermann pure pursuit controller for Nav2. It tracks path curvature directly and avoids differential-drive rotate-in-place commands.
+    </description>
+  </class>
+</library>
